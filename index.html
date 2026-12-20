@@ -143,9 +143,34 @@
   #upload-banner button { background:#fff; color:var(--text); border:none; padding:7px 12px; border-radius:6px; font-weight:600; cursor:pointer; }
   .btn-tambah { background:var(--biru); color:#fff; border:none; padding:9px 14px; border-radius:6px; font-size:13px; font-weight:600; cursor:pointer; }
 </style>
+<style id="hubs-css">
+/* Pusat Hisana: link antar repo (sama di semua repo) */
+.hubs{background:#0f172a;border-bottom:1px solid rgba(255,255,255,.12);font-family:inherit}
+.hubs-in{display:flex;align-items:stretch;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 28px;max-width:1240px;margin:0 auto}
+.hubs-in::-webkit-scrollbar{display:none}
+.hubs-lbl{flex:none;align-self:center;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#94a3b8;margin-right:10px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.hubs a{flex:none;display:flex;flex-direction:column;justify-content:center;padding:10px 14px 9px;text-decoration:none;border-bottom:2px solid transparent;line-height:1.2;transition:border-color .15s}
+.hubs a b{font-size:13px;font-weight:600;color:#f8fafc}
+.hubs a span{font-size:11px;color:#94a3b8}
+.hubs a:hover{border-bottom-color:#fbbf24}
+.hubs a[aria-current="page"]{border-bottom-color:#dc2626}
+.hubs a[aria-current="page"] b{color:#fbbf24}
+.hubs a.soon{pointer-events:none;opacity:.45}
+@media (max-width:600px){.hubs-in{padding:0 12px}.hubs-lbl{display:none}.hubs a{padding:10px 11px 9px}.hubs a span{display:none}}
+</style>
 </head>
 <body>
 
+<nav class="hubs" aria-label="Pusat Hisana lainnya">
+  <div class="hubs-in">
+    <span class="hubs-lbl">Pusat Hisana</span>
+    <a href="https://radendharu-arch.github.io/Hisana-Surabaya-Raya-Reports/"><b>Laporan Sales</b><span>Penjualan, performa, stock opname</span></a>
+    <a href="https://radendharu-arch.github.io/hisana-operasional/" class="soon" title="Segera"><b>Operasional</b><span>Kedatangan, waste, kualitas data · segera</span></a>
+    <a href="https://radendharu-arch.github.io/laporan_selisih_hisana_surabaya/" aria-current="page"><b>Selisih POS</b><span>POS vs platform online</span></a>
+    <a href="https://radendharu-arch.github.io/Hpp_Hisana_Surabaya_Raya/"><b>HPP &amp; Harga</b><span>HPP, harga menu, promo</span></a>
+    <a href="https://radendharu-arch.github.io/Database_Hisana_Surabaya/"><b>Database Gerai</b><span>Data gerai &amp; kacab</span></a>
+  </div>
+</nav>
 <header>
   <div>
     <h1>Laporan Selisih POS - Platform</h1>
